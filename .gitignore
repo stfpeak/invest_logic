@@ -1,0 +1,22 @@
+# Generated data
+limit_data/hot_data.js
+limit_data/hot_analysis.html
+limit_data/*.csv
+limit_data/涨停*.json
+limit_data/连扳池.json
+limit_data/跌停池.json
+limit_data/炸板池.json
+limit_data/冲刺涨停.json
+limit_data/summary.json
+limit_data/daily_concept_ranking.json
+limit_data/涨停概念归类报告.md
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Claude
+.claude/

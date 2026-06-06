@@ -1,0 +1,14 @@
+[Unit]
+Description=涨停热点推演系统 — Hot Stock Analysis Server
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/invest/invest_logic/invest_logic
+ExecStart=/usr/bin/python3 generate_hot_html.py --serve --port 8080 --host 0.0.0.0
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
